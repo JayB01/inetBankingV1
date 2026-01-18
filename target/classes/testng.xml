@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="inetBankingV1 Automation Test Suite">
+
+	<listeners>
+		<listener class-name="com.guru99.qa.ExtentReportListener.ExtentReportNG"/>
+	</listeners>
+	
+
+
+	<test name="inetBankingV1 Test Cases">
+		<classes>
+		    <class name="com.guru99.qa.testcases.LoginPageTest"></class>
+		    <class name="com.guru99.qa.testcases.HomePageTest"></class>
+			<class name="com.guru99.qa.testcases.AddNewCustomerTest"></class>
+			
+			
+		</classes>
+	</test>
+</suite>
